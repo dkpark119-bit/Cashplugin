@@ -1,0 +1,26 @@
+name: CustomCashPlugin
+version: '${version}'
+main: com.customcash.CustomCashPlugin
+api-version: '1.21'
+description: SQLite 기반 독립형 캐시 화폐 플러그인 (Paper 1.21.11)
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  캐시:
+    description: 캐시 잔액 확인 및 관리 명령어
+    usage: /캐시 [확인|지급|차감|설정|리로드]
+    aliases:
+      - cash
+    permission: customcash.use
+
+permissions:
+  customcash.use:
+    description: 본인 캐시 잔액 확인 권한
+    default: true
+  customcash.check:
+    description: 다른 유저의 캐시 잔액 확인 권한
+    default: op
+  customcash.admin:
+    description: 캐시 지급/차감/설정/리로드 관리자 권한
+    default: op

@@ -1,0 +1,22 @@
+# CustomCashPlugin 설정 파일
+prefix: "&8[&b캐시&8] &r"
+unit: "캐시"
+starting-balance: 0
+enable-transaction-log: true
+
+messages:
+  no-permission: "&c권한이 없습니다."
+  player-only: "&c플레이어만 사용할 수 있는 명령어입니다."
+  player-not-found: "&c해당 유저의 데이터를 찾을 수 없습니다: &f{player}"
+  invalid-amount: "&c올바른 금액(0 이상의 정수)을 입력해 주세요."
+  positive-amount-only: "&c1 이상의 정수를 입력해 주세요."
+  balance-self: "&f현재 보유 캐시: &b{amount}&f{unit}"
+  balance-other: "&e{player}&f님의 보유 캐시: &b{amount}&f{unit}"
+  give-success: "&e{player}&f님에게 &b{amount}{unit}&f을(를) 지급했습니다. &7(현재: {balance}{unit})"
+  give-notify: "&b{amount}{unit}&f을(를) 지급받았습니다. &7(현재: {balance}{unit})"
+  take-success: "&e{player}&f님의 캐시에서 &c{amount}{unit}&f을(를) 차감했습니다. &7(현재: {balance}{unit})"
+  take-notify: "&c{amount}{unit}&f이(가) 차감되었습니다. &7(현재: {balance}{unit})"
+  take-not-enough: "&c해당 유저의 캐시가 부족합니다. &7(현재 보유: {balance}{unit})"
+  set-success: "&e{player}&f님의 캐시를 &b{amount}{unit}&f(으)로 설정했습니다."
+  set-notify: "&f보유 캐시가 &b{amount}{unit}&f(으)로 설정되었습니다."
+  reloaded: "&a설정을 리로드했습니다."
